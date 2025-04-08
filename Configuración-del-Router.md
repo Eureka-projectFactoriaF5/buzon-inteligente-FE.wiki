@@ -19,4 +19,6 @@ En la carpeta `routing` se separa toda la lógica del enrutado, se divide en los
 
 - ``AppRouter.jsx``: Este archivo define el router a utilizar, en este caso `Router.jsx`. **ESTE ARCHIVO NO DEBE MODIFICARSE**. 
 
+Para poder captar mejor las funcionalidades, es recomendable consultar la documentación de [react-router](https://reactrouter.com/start/data/routing).
+
 El contenido de este documento es susceptible a **ampliarse** y **modificarse** a medida que el proyecto crece. 
