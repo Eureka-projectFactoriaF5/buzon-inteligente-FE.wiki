@@ -19,8 +19,6 @@ Comunicación de tareas realizadas en el día de ayer y las que se van hacer hoy
 # 🗣️ Discussion topics  
 **Time:** 9:30 - 10:30  
 
-### 🔹 Items
-
 | Nombre     | Qué hizo                                                                 | Qué va a hacer                                                      |
 |------------|--------------------------------------------------------------------------|----------------------------------------------------------------------|
 | **Erika**  | Realizó la vista de inicio                                               | Espera los componentes footer y navbar (pendientes PR)              |
