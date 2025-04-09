@@ -1,0 +1,5 @@
+## 📘 Introducción
+
+Este proyecto tiene como objetivo desarrollar un MVP funcional de una plataforma de gestión de pedidos y lockers inteligentes. La solución contempla una **web orientada al usuario final**, donde podrá registrarse, iniciar sesión, gestionar sus pedidos y recibir notificaciones automáticas. Además, se incluye una interfaz para el uso de **lockers físicos**, pensada para repartidores y destinatarios, que permite la entrega y recogida segura de paquetes mediante compartimentos automatizados.
+
+Desde el punto de vista técnico, el equipo está trabajando con tecnologías como **React**, **Tailwind CSS** y un sistema de rutas para gestionar las diferentes vistas del flujo. Se sigue una metodología ágil, organizando las tareas a través de **Jira**, con roles rotativos de Scrum Master y buenas prácticas de desarrollo colaborativo. Cada rama se nombra siguiendo el ticket de Jira en *kebab-case* y los commits se realizan en inglés, describiendo claramente los cambios implementados. Este MVP sienta las bases para iteraciones futuras más robustas e integradas con el ecosistema logístico.
