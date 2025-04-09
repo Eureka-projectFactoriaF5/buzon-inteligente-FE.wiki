@@ -14,7 +14,7 @@ Bienvenido a la wiki del proyecto **Buzón Inteligente**. Aquí encontrarás tod
   Normas y ejemplos para escribir mensajes de commit consistentes y descriptivos.
 - [Documentación Técnica](./Documentacion_Tecnica.md)  
   Información sobre la implementación, APIs, configuraciones y dependencias.
-- [Flujo de Uso del Buzón](./Flujo_de_Uso.md)  
+- [Flujo de Uso del Buzón](./User_Flow.md)  
   Descripción de los procesos: registro de usuarios, apertura exterior, selección de compartimento y finalización.
 - [Preguntas Frecuentes (FAQ)](./FAQ.md)  
   Respuestas a las dudas más comunes que puedan surgir.
