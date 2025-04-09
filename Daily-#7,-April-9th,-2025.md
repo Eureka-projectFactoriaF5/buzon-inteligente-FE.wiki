@@ -1,4 +1,5 @@
 # 📅 Date Apr 9, 2025  
+
 # 👥 Participants 
 * Celia 
 * Karina 
@@ -22,7 +23,8 @@ Item:
 - Erika: Realizó la vista de inicio y esta a la espera de los componentes footer y navbar (pendientes pr) 
 -Rosa: Esta realizando el formulario de registro, el día de hoy hará pair programming para terminarlo 
 -Patricia: Terminó el footer, instalo la fuente en Tailwind y se asignará una tarea hoy (pr solicitada) 
--Jesús: Terminó el Header con Navbar y se asignará una tarea hoy (pr solicitada) -Eva: Solicita ayuda y requiere de pair programming para hacer los tickets de jira 
+-Jesús: Terminó el Header con Navbar y se asignará una tarea hoy (pr solicitada) 
+-Eva: Solicita ayuda y requiere de pair programming para hacer los tickets de jira 
 -Emma: Ha comentado que no puede acceder al jira y se asignará una tarea el dia de hoy 
 -Carlota: Terminó las vistas y el prototipado del locker en Figma. Nuevo rol como Scrum. 
 -Lidia: Formulario Login sin funcionalidad. Nuevo rol como Scrum. 
