@@ -42,7 +42,7 @@ Seguimiento del avance del Sprint y coordinación de equipo.
 El equipo avanza bien en el desarrollo de las vistas principales y funcionalidades clave.  
 Varios formularios ya están implementados o en fase final (registro, login), mientras que otras tareas como la funcionalidad de notificaciones, pop-ups y enrutado están en desarrollo activo.  
 El equipo ha trabajado de forma colaborativa con pair programming y tareas bien distribuidas.  
-Se ha definido claramente el Sprint 3 y se están empezando a abordar nuevas funcionalidades.  
+Se está definiendo claramente el Sprint 3. 
 Las tareas están priorizadas y etiquetadas correctamente en Jira, lo que facilita la asignación y seguimiento.
 
 ---
