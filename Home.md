@@ -52,6 +52,11 @@ Se invita a todos los miembros del equipo a colaborar en la actualización y mej
   Instrucciones para la correcta gestión y colaboración en el repositorio.
 
 ---
+## Recursos Código
+- Tailwind: https://tailwindcss.com/plus
+- Teclado Tailwind: https://lexingtonthemes.com/tutorials/how-to-create-a-virtual-keyboard-with-tailwind-css-and-javascript/
+- Flowbite: https://flowbite.com/docs/components/popover/
+
 
 
 
