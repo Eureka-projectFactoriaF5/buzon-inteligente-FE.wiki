@@ -11,6 +11,7 @@ Bienvenido a la wiki del proyecto **Buzón Inteligente**. Aquí encontrarás tod
 - [Estructura del Proyecto](./Estructura_del_Proyecto.md)  
   Detalles sobre la arquitectura, componentes y flujo de trabajo del sistema.
 - [Guía de Convenciones de Commits](./Guia_de_Commits.md)  
+- [Guía de Versiones](./Guia_de_Versiones.md)
   Normas y ejemplos para escribir mensajes de commit consistentes y descriptivos.
 - [Documentación Técnica](./Documentacion_Tecnica.md)  
   Información sobre la implementación, APIs, configuraciones y dependencias.
