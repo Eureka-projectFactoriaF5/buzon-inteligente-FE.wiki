@@ -1,7 +1,7 @@
 # 📝 Reunión Product Owner - Cliente
 
 **Fecha:** 14/04/2025  
-**Hora:** [Por especificar]  
+**Hora:** 12:30  
 **Lugar / Enlace:** Online  
 **Asistentes:**  
 - **Product Owners:** Ayelén Marcos, Alejandro Arias  
