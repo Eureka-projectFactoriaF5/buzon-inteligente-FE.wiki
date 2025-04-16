@@ -33,7 +33,7 @@ Se mantiene el enfoque en avanzar en vistas, integrar funcionalidad, testear com
 | **Jesús**    | Estuvo corrigiendo una PR.                                                                                    | Se pondrá con vistas pendientes.                                                                                 |
 | **Erika**    | Hizo tests y revisó PRs.                                                                                      | Continuará haciendo tests.                                                                                       |
 | **Emma**     | Implementó los checkboxes del locker.                                                                         | Se le asignará una nueva tarea.                                                                                  |
-| **Karina**   | _(Sin actualización específica ayer)_                                                                         | Seguirá con la funcionalidad y el modal de credencial de acceso incorrecta.                                      |
+| **Karina**   | Ayer terminó de hacer el modal del mensaje de credencial de acceso incorrecta                                                                        | Seguirá con la funcionalidad y el modal de credencial de acceso incorrecta, cuando solucione sus problemas con git subirá el coódigo                                     |
 
 ---
 
